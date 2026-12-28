@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Watercolor drawing of three small robots building, inspecting and napping on a chain of colorful blocks">
-</p>
+<img src="assets/crabby.png" width="180" align="right" alt="Crabby, the red robot crab mascot of Crabwink Studio">
 
 ## Hi, I'm Beroni 👋
 
@@ -18,7 +16,7 @@ Writing software since 2018, in Web3 since 2020.
 
 **Code:** Rust · Go · C# · Solidity · TypeScript · React
 
-**AI:** AI code review agents · Claude Code skills · Codex · Grok Build · MCP
+**AI:** AI code review agents · Claude Code skills · Codex · Grok Build · MCP · RAG · Agent swarms · Multi-agent orchestration · Agentic workflows · Context engineering
 
 ### Say hi
 
