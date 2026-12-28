@@ -1,6 +1,4 @@
-<img src="assets/crabby.png" width="180" align="right" alt="Crabby, the red robot crab mascot of Crabwink Studio">
-
-## Hi, I'm Beroni 👋
+## <img src="assets/crabby.png" width="180" align="right" alt="Crabby, the red robot crab mascot of Crabwink Studio"> Hi, I'm Beroni 👋
 
 Blockchain Engineer at [Klever](https://github.com/klever-io).
 Writing software since 2018, in Web3 since 2020.
