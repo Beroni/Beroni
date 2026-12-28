@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.webp" width="100%" alt="Watercolor drawing of three small robots building, inspecting and napping on a chain of colorful blocks">
+</p>
+
 ## Hi, I'm Beroni 👋
 
 Blockchain Engineer at [Klever](https://github.com/klever-io).
